@@ -1,15 +1,15 @@
 {
  "MA": {
   "name": "Massachusetts",
-  "last_run": "2026-11-29T18:46:05Z",
-  "last_success": "2026-11-29T18:46:05Z",
+  "last_run": "2026-11-30T03:33:15Z",
+  "last_success": "2026-11-30T03:33:15Z",
   "ok": true,
   "bills_total": 12129,
   "tracked": 15,
   "sessions": {
    "194": {
     "bills": 12129,
-    "seconds": 43
+    "seconds": 51
    },
    "195": {
     "bills": 0,
@@ -23,15 +23,15 @@
  },
  "TX": {
   "name": "Texas",
-  "last_run": "2026-11-29T18:46:05Z",
-  "last_success": "2026-11-29T18:46:05Z",
+  "last_run": "2026-11-30T03:33:15Z",
+  "last_success": "2026-11-30T03:33:15Z",
   "ok": true,
   "bills_total": 14525,
   "tracked": 17,
   "sessions": {
    "89R": {
     "bills": 11503,
-    "seconds": 8
+    "seconds": 9
    },
    "891": {
     "bills": 592,
@@ -39,7 +39,7 @@
    },
    "892": {
     "bills": 692,
-    "seconds": 0
+    "seconds": 1
    },
    "90R": {
     "bills": 1738,
@@ -51,15 +51,15 @@
  },
  "VA": {
   "name": "Virginia",
-  "last_run": "2026-11-29T18:46:05Z",
-  "last_success": "2026-11-29T18:46:05Z",
+  "last_run": "2026-11-30T03:33:15Z",
+  "last_success": "2026-11-30T03:33:15Z",
   "ok": true,
   "bills_total": 4433,
   "tracked": 5,
   "sessions": {
    "20261": {
     "bills": 3646,
-    "seconds": 9
+    "seconds": 12
    },
    "20262": {
     "bills": 312,
@@ -75,7 +75,7 @@
  },
  "MD": {
   "name": "Maryland",
-  "last_run": "2026-11-29T18:46:05Z",
+  "last_run": "2026-11-30T03:33:15Z",
   "last_success": "2026-11-12T18:25:26Z",
   "ok": false,
   "bills_total": 2671,
@@ -83,7 +83,7 @@
   "sessions": {
    "2026RS": {
     "bills": 2671,
-    "seconds": 6
+    "seconds": 7
    },
    "2027RS": {
     "error": "JSONDecodeError: Expecting value: line 2 column 1 (char 2)"
@@ -94,8 +94,8 @@
  },
  "CO": {
   "name": "Colorado",
-  "last_run": "2026-11-29T18:46:05Z",
-  "last_success": "2026-11-29T18:46:05Z",
+  "last_run": "2026-11-30T03:33:15Z",
+  "last_success": "2026-11-30T03:33:15Z",
   "ok": true,
   "bills_total": 749,
   "tracked": 3,
@@ -106,7 +106,7 @@
    },
    "2026A": {
     "bills": 714,
-    "seconds": 61
+    "seconds": 62
    },
    "2027A": {
     "bills": 0,
@@ -118,15 +118,15 @@
  },
  "MI": {
   "name": "Michigan",
-  "last_run": "2026-11-29T18:46:05Z",
-  "last_success": "2026-11-29T18:46:05Z",
+  "last_run": "2026-11-30T03:33:15Z",
+  "last_success": "2026-11-30T03:33:15Z",
   "ok": true,
   "bills_total": 4312,
   "tracked": 7,
   "sessions": {
    "2025-2026": {
     "bills": 4312,
-    "seconds": 16
+    "seconds": 15
    },
    "2027-2028": {
     "bills": 0,
@@ -138,8 +138,8 @@
  },
  "MN": {
   "name": "Minnesota",
-  "last_run": "2026-11-29T18:46:05Z",
-  "last_success": "2026-11-29T18:46:05Z",
+  "last_run": "2026-11-30T03:33:15Z",
+  "last_success": "2026-11-30T03:33:15Z",
   "ok": true,
   "bills_total": 10581,
   "tracked": 12,
@@ -158,15 +158,15 @@
  },
  "WI": {
   "name": "Wisconsin",
-  "last_run": "2026-11-29T18:46:05Z",
-  "last_success": "2026-11-29T18:46:05Z",
+  "last_run": "2026-11-30T03:33:15Z",
+  "last_success": "2026-11-30T03:33:15Z",
   "ok": true,
   "bills_total": 2749,
   "tracked": 5,
   "sessions": {
    "2025": {
     "bills": 2749,
-    "seconds": 4
+    "seconds": 5
    },
    "2027": {
     "bills": 0,
@@ -178,15 +178,15 @@
  },
  "GA": {
   "name": "Georgia",
-  "last_run": "2026-11-29T18:46:05Z",
-  "last_success": "2026-11-29T18:46:05Z",
+  "last_run": "2026-11-30T03:33:15Z",
+  "last_success": "2026-11-30T03:33:15Z",
   "ok": true,
   "bills_total": 5656,
   "tracked": 2,
   "sessions": {
    "20252026": {
     "bills": 5480,
-    "seconds": 49
+    "seconds": 51
    },
    "2026EX": {
     "bills": 176,
@@ -202,19 +202,19 @@
  },
  "NC": {
   "name": "North Carolina",
-  "last_run": "2026-11-29T18:46:05Z",
-  "last_success": "2026-11-29T18:46:05Z",
+  "last_run": "2026-11-30T03:33:15Z",
+  "last_success": "2026-11-30T03:33:15Z",
   "ok": true,
   "bills_total": 4684,
   "tracked": 5,
   "sessions": {
    "2025": {
     "bills": 2342,
-    "seconds": 40
+    "seconds": 31
    },
    "2027": {
     "bills": 2342,
-    "seconds": 2983
+    "seconds": 2972
    }
   },
   "requests": 110,
