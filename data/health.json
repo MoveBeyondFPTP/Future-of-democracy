@@ -1,37 +1,37 @@
 {
  "MA": {
   "name": "Massachusetts",
-  "last_run": "2026-12-07T23:53:42Z",
-  "last_success": "2026-12-07T23:53:42Z",
+  "last_run": "2026-12-08T21:58:26Z",
+  "last_success": "2026-12-08T21:58:26Z",
   "ok": true,
   "bills_total": 12174,
   "tracked": 15,
   "sessions": {
    "194": {
     "bills": 12174,
-    "seconds": 50
+    "seconds": 48
    },
    "195": {
     "bills": 0,
     "note": "not published yet"
    }
   },
-  "requests": 28,
+  "requests": 26,
   "warnings": [
    "detail H5658: HTTPSConnectionPool(host='malegislature.gov', port=443): Max retries exceeded with url: /api/GeneralCourts/194/Documents/H5658 (Caused by ResponseError('too many 500 error responses'))"
   ]
  },
  "TX": {
   "name": "Texas",
-  "last_run": "2026-12-07T23:53:42Z",
-  "last_success": "2026-12-07T23:53:42Z",
+  "last_run": "2026-12-08T21:58:26Z",
+  "last_success": "2026-12-08T21:58:26Z",
   "ok": true,
-  "bills_total": 14667,
+  "bills_total": 14683,
   "tracked": 18,
   "sessions": {
    "89R": {
     "bills": 11503,
-    "seconds": 10
+    "seconds": 7
    },
    "891": {
     "bills": 592,
@@ -39,34 +39,34 @@
    },
    "892": {
     "bills": 692,
-    "seconds": 1
+    "seconds": 0
    },
    "90R": {
-    "bills": 1880,
-    "seconds": 36
+    "bills": 1896,
+    "seconds": 37
    }
   },
-  "requests": 7,
+  "requests": 1,
   "warnings": []
  },
  "VA": {
   "name": "Virginia",
-  "last_run": "2026-12-07T23:53:42Z",
-  "last_success": "2026-12-07T23:53:42Z",
+  "last_run": "2026-12-08T21:58:26Z",
+  "last_success": "2026-12-08T21:58:26Z",
   "ok": true,
-  "bills_total": 4448,
+  "bills_total": 4451,
   "tracked": 5,
   "sessions": {
    "20261": {
     "bills": 3646,
-    "seconds": 11
+    "seconds": 8
    },
    "20262": {
     "bills": 312,
     "seconds": 1
    },
    "20271": {
-    "bills": 490,
+    "bills": 493,
     "seconds": 2
    }
   },
@@ -75,18 +75,19 @@
  },
  "MD": {
   "name": "Maryland",
-  "last_run": "2026-12-07T23:53:42Z",
-  "last_success": "2026-11-12T18:25:26Z",
-  "ok": false,
-  "bills_total": 2671,
+  "last_run": "2026-12-08T21:58:26Z",
+  "last_success": "2026-12-08T21:58:26Z",
+  "ok": true,
+  "bills_total": 2672,
   "tracked": 8,
   "sessions": {
    "2026RS": {
     "bills": 2671,
-    "seconds": 6
+    "seconds": 5
    },
    "2027RS": {
-    "error": "JSONDecodeError: Expecting value: line 2 column 1 (char 2)"
+    "bills": 1,
+    "seconds": 0
    }
   },
   "requests": 2,
@@ -94,15 +95,15 @@
  },
  "CO": {
   "name": "Colorado",
-  "last_run": "2026-12-07T23:53:42Z",
-  "last_success": "2026-12-07T23:53:42Z",
+  "last_run": "2026-12-08T21:58:26Z",
+  "last_success": "2026-12-08T21:58:26Z",
   "ok": true,
   "bills_total": 749,
   "tracked": 3,
   "sessions": {
    "2025B": {
     "bills": 35,
-    "seconds": 2
+    "seconds": 3
    },
    "2026A": {
     "bills": 714,
@@ -118,55 +119,55 @@
  },
  "MI": {
   "name": "Michigan",
-  "last_run": "2026-12-07T23:53:42Z",
-  "last_success": "2026-12-07T23:53:42Z",
+  "last_run": "2026-12-08T21:58:26Z",
+  "last_success": "2026-12-08T21:58:26Z",
   "ok": true,
-  "bills_total": 4382,
+  "bills_total": 4389,
   "tracked": 7,
   "sessions": {
    "2025-2026": {
-    "bills": 4382,
-    "seconds": 14
+    "bills": 4389,
+    "seconds": 17
    },
    "2027-2028": {
     "bills": 0,
     "note": "not published yet"
    }
   },
-  "requests": 21,
+  "requests": 25,
   "warnings": []
  },
  "MN": {
   "name": "Minnesota",
-  "last_run": "2026-12-07T23:53:42Z",
-  "last_success": "2026-12-07T23:53:42Z",
+  "last_run": "2026-12-08T21:58:26Z",
+  "last_success": "2026-12-08T21:58:26Z",
   "ok": true,
   "bills_total": 10581,
   "tracked": 12,
   "sessions": {
    "0942025": {
     "bills": 10581,
-    "seconds": 43
+    "seconds": 147
    },
    "0952027": {
     "bills": 0,
     "note": "not published yet"
    }
   },
-  "requests": 52,
+  "requests": 472,
   "warnings": []
  },
  "WI": {
   "name": "Wisconsin",
-  "last_run": "2026-12-07T23:53:42Z",
-  "last_success": "2026-12-07T23:53:42Z",
+  "last_run": "2026-12-08T21:58:26Z",
+  "last_success": "2026-12-08T21:58:26Z",
   "ok": true,
   "bills_total": 2749,
   "tracked": 5,
   "sessions": {
    "2025": {
     "bills": 2749,
-    "seconds": 4
+    "seconds": 3
    },
    "2027": {
     "bills": 0,
@@ -178,45 +179,46 @@
  },
  "GA": {
   "name": "Georgia",
-  "last_run": "2026-12-07T23:53:42Z",
-  "last_success": "2026-12-06T18:46:16Z",
-  "ok": false,
-  "bills_total": 176,
+  "last_run": "2026-12-08T21:58:26Z",
+  "last_success": "2026-12-08T21:58:26Z",
+  "ok": true,
+  "bills_total": 5656,
   "tracked": 2,
   "sessions": {
    "20252026": {
-    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "bills": 5480,
+    "seconds": 49
    },
    "2026EX": {
     "bills": 176,
-    "seconds": 14
+    "seconds": 2
    },
    "20272028": {
     "bills": 0,
     "note": "not published yet"
    }
   },
-  "requests": 8,
+  "requests": 31,
   "warnings": []
  },
  "NC": {
   "name": "North Carolina",
-  "last_run": "2026-12-07T23:53:42Z",
-  "last_success": "2026-12-07T23:53:42Z",
+  "last_run": "2026-12-08T21:58:26Z",
+  "last_success": "2026-12-08T21:58:26Z",
   "ok": true,
   "bills_total": 4684,
   "tracked": 5,
   "sessions": {
    "2025": {
     "bills": 2342,
-    "seconds": 31
+    "seconds": 42
    },
    "2027": {
     "bills": 2342,
-    "seconds": 2991
+    "seconds": 2981
    }
   },
-  "requests": 112,
+  "requests": 111,
   "warnings": [
    "detail https://www.ncleg.gov/BillLookUp/2027/H1246: HTTPSConnectionPool(host='www.ncleg.gov', port=443): Max retries exceeded with url: /BillLookUp/2027/H1246 (Caused by ResponseError('too many 500 error responses'))",
    "detail https://www.ncleg.gov/BillLookUp/2027/H1240: HTTPSConnectionPool(host='www.ncleg.gov', port=443): Max retries exceeded with url: /BillLookUp/2027/H1240 (Caused by ResponseError('too many 500 error responses'))",
