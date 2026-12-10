@@ -1,7 +1,7 @@
 {
  "state": "MA",
  "name": "Massachusetts",
- "generated": "2026-12-09T06:50:23Z",
+ "generated": "2026-12-10T00:58:36Z",
  "bills": [
   {
    "id": "ma-194-H5584",
@@ -234,11 +234,11 @@
      "role": "primary"
     },
     {
-     "name": "Simon Cataldo",
+     "name": "Michael J. Barrett",
      "role": "cosponsor"
     },
     {
-     "name": "Michael J. Barrett",
+     "name": "Simon Cataldo",
      "role": "cosponsor"
     }
    ],
@@ -386,7 +386,7 @@
      "role": "primary"
     },
     {
-     "name": "Kenneth I. Gordon",
+     "name": "Cindy F. Friedman",
      "role": "cosponsor"
     },
     {
@@ -394,7 +394,7 @@
      "role": "cosponsor"
     },
     {
-     "name": "Cindy F. Friedman",
+     "name": "Kenneth I. Gordon",
      "role": "cosponsor"
     }
    ],
@@ -609,11 +609,11 @@
      "role": "primary"
     },
     {
-     "name": "Margaret R. Scarsdale",
+     "name": "Cynthia Stone Creem",
      "role": "cosponsor"
     },
     {
-     "name": "Cynthia Stone Creem",
+     "name": "Margaret R. Scarsdale",
      "role": "cosponsor"
     }
    ],
@@ -850,11 +850,15 @@
      "role": "primary"
     },
     {
-     "name": "Patricia D. Jehlen",
+     "name": "Robyn K. Kennedy",
      "role": "cosponsor"
     },
     {
-     "name": "Brendan P. Crighton",
+     "name": "Brian W. Murray",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Adam Gómez",
      "role": "cosponsor"
     },
     {
@@ -866,7 +870,7 @@
      "role": "cosponsor"
     },
     {
-     "name": "Sal N. DiDomenico",
+     "name": "Jason M. Lewis",
      "role": "cosponsor"
     },
     {
@@ -874,7 +878,15 @@
      "role": "cosponsor"
     },
     {
-     "name": "Jason M. Lewis",
+     "name": "Sal N. DiDomenico",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Patricia D. Jehlen",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Brendan P. Crighton",
      "role": "cosponsor"
     },
     {
@@ -882,43 +894,7 @@
      "role": "cosponsor"
     },
     {
-     "name": "Michael J. Barrett",
-     "role": "cosponsor"
-    },
-    {
-     "name": "Joanne M. Comerford",
-     "role": "cosponsor"
-    },
-    {
-     "name": "Erika Uyterhoeven",
-     "role": "cosponsor"
-    },
-    {
-     "name": "Manny Cruz",
-     "role": "cosponsor"
-    },
-    {
-     "name": "Natalie M. Higgins",
-     "role": "cosponsor"
-    },
-    {
-     "name": "Margaret R. Scarsdale",
-     "role": "cosponsor"
-    },
-    {
-     "name": "Danillo A. Sena",
-     "role": "cosponsor"
-    },
-    {
-     "name": "John J. Cronin",
-     "role": "cosponsor"
-    },
-    {
-     "name": "James B. Eldridge",
-     "role": "cosponsor"
-    },
-    {
-     "name": "Paul W. Mark",
+     "name": "Simon Cataldo",
      "role": "cosponsor"
     },
     {
@@ -926,19 +902,43 @@
      "role": "cosponsor"
     },
     {
-     "name": "Simon Cataldo",
+     "name": "Paul W. Mark",
      "role": "cosponsor"
     },
     {
-     "name": "Robyn K. Kennedy",
+     "name": "James B. Eldridge",
      "role": "cosponsor"
     },
     {
-     "name": "Brian W. Murray",
+     "name": "John J. Cronin",
      "role": "cosponsor"
     },
     {
-     "name": "Adam Gómez",
+     "name": "Danillo A. Sena",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Margaret R. Scarsdale",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Natalie M. Higgins",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Manny Cruz",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Erika Uyterhoeven",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Joanne M. Comerford",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Michael J. Barrett",
      "role": "cosponsor"
     }
    ],
