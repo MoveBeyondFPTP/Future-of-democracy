@@ -1,7 +1,7 @@
 {
  "state": "MI",
  "name": "Michigan",
- "generated": "2026-12-16T04:47:45Z",
+ "generated": "2026-12-16T19:57:58Z",
  "bills": [
   {
    "id": "mi-2025-2026-SR164",
@@ -190,7 +190,7 @@
      "role": "cosponsor"
     }
    ],
-   "text_url": "https://legislature.mi.gov/documents/2025-2026/resolutionadopted/Senate/htm/2026-SAR-0164.htm",
+   "text_url": "https://legislature.mi.gov/documents/2025-2026/resolutionenrolled/Senate/htm/2026-SER-0164.htm",
    "summary": "",
    "subjects": [],
    "hearings": [],
