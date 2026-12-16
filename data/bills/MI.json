@@ -1,8 +1,214 @@
 {
  "state": "MI",
  "name": "Michigan",
- "generated": "2026-12-15T07:46:28Z",
+ "generated": "2026-12-16T04:47:45Z",
  "bills": [
+  {
+   "id": "mi-2025-2026-SR164",
+   "state": "MI",
+   "session": "2025-2026",
+   "session_name": "2025-2026 Session",
+   "number": "SR 164",
+   "chamber": "Senate",
+   "type": "resolution",
+   "title": "A resolution of tribute for the Honorable Stephanie Chang.",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SR-0164",
+   "status": "introduced",
+   "actions": [
+    {
+     "date": "2026-12-15",
+     "chamber": "Senate",
+     "text": "INTRODUCED BY SENATOR WINNIE BRINKS"
+    },
+    {
+     "date": "2026-12-15",
+     "chamber": "Senate",
+     "text": "RULES SUSPENDED"
+    },
+    {
+     "date": "2026-12-15",
+     "chamber": "Senate",
+     "text": "ADOPTED"
+    },
+    {
+     "date": "2026-12-15",
+     "chamber": "Senate",
+     "text": "ENTIRE MEMBERSHIP OF THE SENATE AND LIEUTENANT GOVERNOR NAMED CO-SPONSORS"
+    }
+   ],
+   "sponsors": [
+    {
+     "name": "Winnie Brinks",
+     "role": "primary"
+    },
+    {
+     "name": "Thomas A. Albert",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Sarah Anthony",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Rosemary Bayer",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Joseph N. Bellino Jr.",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Jon C. Bumstead",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Darrin Camilleri",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Mary Cavanagh",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Stephanie Chang",
+     "role": "cosponsor"
+    },
+    {
+     "name": "John Cherry",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Kevin Daley",
+     "role": "cosponsor"
+    },
+    {
+     "name": "John Damoose",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Erika Geiss",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Chedrick Greene",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Roger Hauck",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Kevin Hertel",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Michele Hoitenga",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Mark E. Huizenga",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Jeff Irwin",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Ruth A. Johnson",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Veronica Klinefelt",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Dan Lauwers",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Jonathan Lindsey",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Edward W. McBroom",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Sean McCann",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Mallory McMorrow",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Jeremy Moss",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Aric Nesbitt",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Rick Outman",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Dayna Polehanki",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Jim Runestad",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Sylvia A. Santana",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Sue Shink",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Sam Singh",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Lana Theis",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Roger Victory",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Michael Webber",
+     "role": "cosponsor"
+    },
+    {
+     "name": "Paul Wojno",
+     "role": "cosponsor"
+    }
+   ],
+   "text_url": "https://legislature.mi.gov/documents/2025-2026/resolutionadopted/Senate/htm/2026-SAR-0164.htm",
+   "summary": "",
+   "subjects": [],
+   "hearings": [],
+   "last_action": "ENTIRE MEMBERSHIP OF THE SENATE AND LIEUTENANT GOVERNOR NAMED CO-SPONSORS",
+   "last_action_date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "categories": {
+    "svra": {
+     "level": "match",
+     "terms": [
+      "michigan voting rights act"
+     ],
+     "subtags": [
+      "comprehensive_svra"
+     ]
+    }
+   }
+  },
   {
    "id": "mi-2025-2026-SB964",
    "state": "MI",
