@@ -1,8 +1,8 @@
 {
  "MA": {
   "name": "Massachusetts",
-  "last_run": "2026-12-26T16:29:53Z",
-  "last_success": "2026-12-26T16:29:53Z",
+  "last_run": "2026-12-27T01:41:56Z",
+  "last_success": "2026-12-27T01:41:56Z",
   "ok": true,
   "bills_total": 12267,
   "tracked": 15,
@@ -16,17 +16,17 @@
     "note": "not published yet"
    }
   },
-  "requests": 34,
+  "requests": 26,
   "warnings": [
    "detail H5658: HTTPSConnectionPool(host='malegislature.gov', port=443): Max retries exceeded with url: /api/GeneralCourts/194/Documents/H5658 (Caused by ResponseError('too many 500 error responses'))"
   ]
  },
  "TX": {
   "name": "Texas",
-  "last_run": "2026-12-26T16:29:53Z",
-  "last_success": "2026-12-26T02:26:19Z",
-  "ok": false,
-  "bills_total": 12787,
+  "last_run": "2026-12-27T01:41:56Z",
+  "last_success": "2026-12-27T01:41:56Z",
+  "ok": true,
+  "bills_total": 15030,
   "tracked": 18,
   "sessions": {
    "89R": {
@@ -42,7 +42,8 @@
     "seconds": 0
    },
    "90R": {
-    "error": "RuntimeError: could not connect to Texas FTP"
+    "bills": 2243,
+    "seconds": 19
    }
   },
   "requests": 0,
@@ -50,15 +51,15 @@
  },
  "VA": {
   "name": "Virginia",
-  "last_run": "2026-12-26T16:29:53Z",
-  "last_success": "2026-12-26T16:29:53Z",
+  "last_run": "2026-12-27T01:41:56Z",
+  "last_success": "2026-12-27T01:41:56Z",
   "ok": true,
   "bills_total": 4496,
   "tracked": 5,
   "sessions": {
    "20261": {
     "bills": 3646,
-    "seconds": 11
+    "seconds": 7
    },
    "20262": {
     "bills": 312,
@@ -74,7 +75,7 @@
  },
  "MD": {
   "name": "Maryland",
-  "last_run": "2026-12-26T16:29:53Z",
+  "last_run": "2026-12-27T01:41:56Z",
   "last_success": "2026-12-18T16:22:37Z",
   "ok": false,
   "bills_total": 2671,
@@ -82,7 +83,7 @@
   "sessions": {
    "2026RS": {
     "bills": 2671,
-    "seconds": 6
+    "seconds": 5
    },
    "2027RS": {
     "error": "JSONDecodeError: Expecting value: line 2 column 1 (char 2)"
@@ -93,8 +94,8 @@
  },
  "CO": {
   "name": "Colorado",
-  "last_run": "2026-12-26T16:29:53Z",
-  "last_success": "2026-12-26T16:29:53Z",
+  "last_run": "2026-12-27T01:41:56Z",
+  "last_success": "2026-12-27T01:41:56Z",
   "ok": true,
   "bills_total": 749,
   "tracked": 3,
@@ -117,35 +118,35 @@
  },
  "MI": {
   "name": "Michigan",
-  "last_run": "2026-12-26T16:29:53Z",
-  "last_success": "2026-12-26T16:29:53Z",
+  "last_run": "2026-12-27T01:41:56Z",
+  "last_success": "2026-12-27T01:41:56Z",
   "ok": true,
   "bills_total": 4525,
   "tracked": 8,
   "sessions": {
    "2025-2026": {
     "bills": 4525,
-    "seconds": 30
+    "seconds": 13
    },
    "2027-2028": {
     "bills": 0,
     "note": "not published yet"
    }
   },
-  "requests": 32,
+  "requests": 22,
   "warnings": []
  },
  "MN": {
   "name": "Minnesota",
-  "last_run": "2026-12-26T16:29:53Z",
-  "last_success": "2026-12-26T16:29:53Z",
+  "last_run": "2026-12-27T01:41:56Z",
+  "last_success": "2026-12-27T01:41:56Z",
   "ok": true,
   "bills_total": 10581,
   "tracked": 12,
   "sessions": {
    "0942025": {
     "bills": 10581,
-    "seconds": 37
+    "seconds": 53
    },
    "0952027": {
     "bills": 0,
@@ -157,15 +158,15 @@
  },
  "WI": {
   "name": "Wisconsin",
-  "last_run": "2026-12-26T16:29:53Z",
-  "last_success": "2026-12-26T16:29:53Z",
+  "last_run": "2026-12-27T01:41:56Z",
+  "last_success": "2026-12-27T01:41:56Z",
   "ok": true,
   "bills_total": 2749,
   "tracked": 5,
   "sessions": {
    "2025": {
     "bills": 2749,
-    "seconds": 4
+    "seconds": 5
    },
    "2027": {
     "bills": 0,
@@ -177,15 +178,15 @@
  },
  "GA": {
   "name": "Georgia",
-  "last_run": "2026-12-26T16:29:53Z",
-  "last_success": "2026-12-26T16:29:53Z",
+  "last_run": "2026-12-27T01:41:56Z",
+  "last_success": "2026-12-27T01:41:56Z",
   "ok": true,
   "bills_total": 5656,
   "tracked": 2,
   "sessions": {
    "20252026": {
     "bills": 5480,
-    "seconds": 52
+    "seconds": 49
    },
    "2026EX": {
     "bills": 176,
@@ -201,22 +202,22 @@
  },
  "NC": {
   "name": "North Carolina",
-  "last_run": "2026-12-26T16:29:53Z",
-  "last_success": "2026-12-26T16:29:53Z",
+  "last_run": "2026-12-27T01:41:56Z",
+  "last_success": "2026-12-27T01:41:56Z",
   "ok": true,
   "bills_total": 4686,
   "tracked": 5,
   "sessions": {
    "2025": {
     "bills": 2343,
-    "seconds": 31
+    "seconds": 30
    },
    "2027": {
     "bills": 2343,
-    "seconds": 2982
+    "seconds": 2980
    }
   },
-  "requests": 110,
+  "requests": 111,
   "warnings": [
    "detail https://www.ncleg.gov/BillLookUp/2027/H1246: HTTPSConnectionPool(host='www.ncleg.gov', port=443): Max retries exceeded with url: /BillLookUp/2027/H1246 (Caused by ResponseError('too many 500 error responses'))",
    "detail https://www.ncleg.gov/BillLookUp/2027/H1240: HTTPSConnectionPool(host='www.ncleg.gov', port=443): Max retries exceeded with url: /BillLookUp/2027/H1240 (Caused by ResponseError('too many 500 error responses'))",
